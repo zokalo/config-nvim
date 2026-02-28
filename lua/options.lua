@@ -28,8 +28,7 @@ vim.opt.signcolumn = "number" -- show git/lsp/breakpoint signs merged with line 
 vim.opt.wrap = false -- no line wrapping (if not overridden by filetype plugin)
 vim.opt.list = true -- show special characters (see next line)
 vim.opt.listchars = { tab = "→ ", trail = "-", space = "·" }
-vim.opt.colorcolumn = "80,100,120" -- show line width rulers
-vim.api.nvim_set_hl(0, "ColorColumn", { bg = "#2d2d2d" })  -- one color for all
+-- vim.opt.colorcolumn = "80,100,120" -- line width ruler replaced with virt-column plugin
 -- vim.opt.termguicolors = true -- default value in nvim
 -- vim.opt.background = "dark" -- default value
 
