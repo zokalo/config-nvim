@@ -10,7 +10,7 @@ To extend language support you need to add language in the following files:
 - `plugins/treesitter.lua`
 
 
-## cheatsheet
+## Cheatsheet
 
 - Loading nvim with specified config e.g. `~/.config/my-config`:
   ```sh
