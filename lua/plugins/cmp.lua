@@ -2,7 +2,7 @@ return {
   "hrsh7th/nvim-cmp",
   event = "InsertEnter",
   dependencies = {
-    "hrsh7th/cmp-path", --  ile path completion
+    "hrsh7th/cmp-path", --  file path completion
     "hrsh7th/cmp-buffer", -- buffer completion
     "hrsh7th/cmp-nvim-lsp", -- completion from LSP
   },
