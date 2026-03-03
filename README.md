@@ -25,6 +25,15 @@ All tools read config from `pyproject.toml` in your project root.
 | `<leader>e` | Show diagnostic (E (error), W (warning), H (hint) message) |
 | `[d` / `]d` | Previous / next diagnostic |
 
+## Buffers ([bufferline.nvim](https://github.com/akinsho/bufferline.nvim))
+
+| Key | Action |
+|-----|--------|
+| `<leader>bn` | Next buffer |
+| `<leader>bp` | Previous buffer |
+| `<leader>bd` | Close buffer |
+| Click tab | Switch to buffer |
+
 ## Completion (nvim-cmp)
 
 | Key | Action |
