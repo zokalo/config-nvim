@@ -26,6 +26,7 @@ vim.opt.autoindent = true -- start new lines with same indent as current
 -- opt.smartindent = true -- supersseded by filetype plugin indent 
 
 -- editor visualappearance
+vim.opt.laststatus = 0 -- hide status bar at bottom
 vim.opt.cursorline = true -- highlight the screen line of the cursor
 vim.opt.cursorlineopt = "number" -- highlight only line number of cursor's line
 vim.opt.signcolumn = "number" -- show git/lsp/breakpoint signs merged with line nums
