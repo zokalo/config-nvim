@@ -1,5 +1,9 @@
 -- Configure Neovim itself
 
+-- Disable netrw (nvim-tree replaces it)
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1
+
 -- Install & configure plugin manager
 require("plugin-manager")
 -- built-in Neovim command for file type specific features

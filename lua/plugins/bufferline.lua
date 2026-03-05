@@ -25,6 +25,16 @@ return {
       tab_size = 18,
       diagnostics = "nvim_lsp",
       diagnostics_update_in_insert = false,
+      offsets = {
+        {
+          filetype = "NvimTree",
+          text = function()
+            return vim.fn.fnamemodify(vim.fn.getcwd(), ":t") or "Explorer"
+          end,
+          text_align = "left",
+          separator = true,
+        },
+      },
     },
   },
 }

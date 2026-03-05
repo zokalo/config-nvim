@@ -3,6 +3,9 @@
 Plugin manager: [lazy.nvim](https://github.com/folke/lazy.nvim)
 Default config directory (linux/macos): `~/.config/nvim`
 
+You can find more plugins here: https://neovimcraft.com/
+or here: https://github.com/rockerBOO/awesome-neovim
+
 ## Python development
 
 Completion, syntax/type checking, formatting, and linting are configured via:
@@ -24,6 +27,26 @@ All tools read config from `pyproject.toml` in your project root.
 | `<leader>rn` | Rename symbol |
 | `<leader>e` | Show diagnostic (E (error), W (warning), H (hint) message) |
 | `[d` / `]d` | Previous / next diagnostic |
+
+## File tree ([nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua))
+
+Shows modified, staged, untracked files with different colors.
+
+| Key | Action |
+|-----|--------|
+| `<leader>ft` | Toggle file tree |
+| `<leader>fc` | Find current file in tree |
+
+## Telescope (fuzzy search)
+
+| Key | Action |
+|-----|--------|
+| `<leader>ff` | Find files |
+| `<leader>fg` | Live grep (search in files) |
+| `<leader>fb` | File browser |
+| `<leader>fh` | Help tags |
+| `<leader>fr` | Recent files |
+| `<leader>fs` | Git status (modified, untracked) |
 
 ## Buffers ([bufferline.nvim](https://github.com/akinsho/bufferline.nvim))
 
