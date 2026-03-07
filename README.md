@@ -48,6 +48,17 @@ Shows modified, staged, untracked files with different colors.
 | `<leader>fr` | Recent files |
 | `<leader>fs` | Git status (modified, untracked) |
 
+## Session ([auto-session](https://github.com/rmagatti/auto-session))
+
+Auto-saves and restores open files per directory. Only works inside git repos.
+
+| Key | Action |
+|-----|--------|
+| `<leader>ws` | Save session |
+| `<leader>wr` | Restore session |
+| `<leader>wf` | Session picker |
+| `<leader>wt` | Toggle autosave |
+
 ## Buffers ([bufferline.nvim](https://github.com/akinsho/bufferline.nvim))
 
 | Key | Action |

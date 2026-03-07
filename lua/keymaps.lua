@@ -10,6 +10,12 @@ vim.keymap.set("n", "<leader>fh", "<cmd>Telescope help_tags<cr>", { desc = "Help
 vim.keymap.set("n", "<leader>fr", "<cmd>Telescope oldfiles<cr>", { desc = "Recent files" })
 vim.keymap.set("n", "<leader>fs", "<cmd>Telescope git_status<cr>", { desc = "Git status" })
 
+-- Session (auto-session)
+vim.keymap.set("n", "<leader>ws", "<cmd>AutoSession save<cr>", { desc = "Save session" })
+vim.keymap.set("n", "<leader>wr", "<cmd>AutoSession restore<cr>", { desc = "Restore session" })
+vim.keymap.set("n", "<leader>wf", "<cmd>AutoSession search<cr>", { desc = "Session picker" })
+vim.keymap.set("n", "<leader>wt", "<cmd>AutoSession toggle<cr>", { desc = "Toggle autosave" })
+
 -- Buffer navigation
 vim.keymap.set("n", "<leader>bn", "<cmd>bnext<cr>", { desc = "Next buffer" })
 vim.keymap.set("n", "<leader>bp", "<cmd>bprevious<cr>", { desc = "Previous buffer" })

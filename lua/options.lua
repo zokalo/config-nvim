@@ -46,3 +46,6 @@ vim.opt.hlsearch = true -- highlight matches with last search pattern
 -- split windows
 vim.opt.splitbelow = true -- hor split new window should be below, not on top (?)
 vim.opt.splitright = true -- ver split new window should on on right side, not left
+
+-- session restore (auto-session): buffers, folds, layout, etc.
+vim.opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
