@@ -49,3 +49,12 @@ vim.opt.splitright = true -- ver split new window should on on right side, not l
 
 -- session restore (auto-session): buffers, folds, layout, etc.
 vim.opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
+
+-- autosave files inside git repos
+vim.api.nvim_create_autocmd({ "FocusLost", "BufLeave" }, {
+  callback = function()
+    if vim.bo.modified and vim.fn.finddir(".git", ".;") ~= "" then
+      vim.cmd("silent! write")
+    end
+  end,
+})
