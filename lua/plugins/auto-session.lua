@@ -12,5 +12,8 @@ return {
       local out = vim.fn.systemlist({ "git", "-C", cwd, "rev-parse", "--show-toplevel" })
       return vim.v.shell_error == 0 and #out > 0
     end,
+    pre_save_cmds = {
+      "NvimTreeClose",
+    },
   },
 }

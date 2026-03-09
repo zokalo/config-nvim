@@ -59,6 +59,18 @@ Auto-saves and restores open files per directory. Only works inside git repos.
 | `<leader>wf` | Session picker |
 | `<leader>wt` | Toggle autosave |
 
+## Git signs ([gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim))
+
+Shows added, changed, and deleted lines in the sign column.
+
+| Key | Action |
+|-----|--------|
+| `]h` | Next hunk |
+| `[h` | Previous hunk |
+| `<leader>hp` | Preview hunk |
+| `<leader>hd` | Diff against index |
+| `<leader>hr` | Reset hunk |
+
 ## Buffers ([bufferline.nvim](https://github.com/akinsho/bufferline.nvim))
 
 | Key | Action |
