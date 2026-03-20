@@ -10,7 +10,10 @@ return {
     local telescope = require("telescope")
     telescope.setup({
       defaults = {
-        preview = false,  -- workaround for "Invalid buffer id" in buffer_previewer (race condition)
+        layout_strategy = "horizontal",
+        layout_config = {
+          preview_width = 0.55,
+        },
       },
       extensions = {
         file_browser = {
