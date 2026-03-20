@@ -1,7 +1,7 @@
 -- Fuzzy finder and file browser
 return {
   "nvim-telescope/telescope.nvim",
-  tag = "v0.2.1",  -- pin to stable; master can hit "Invalid buffer id" in buffer_previewer
+  branch = "master",
   dependencies = {
     "nvim-lua/plenary.nvim",
     "nvim-telescope/telescope-file-browser.nvim",

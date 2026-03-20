@@ -43,10 +43,14 @@ Shows modified, staged, untracked files with different colors.
 |-----|--------|
 | `<leader>ff` | Find files |
 | `<leader>fg` | Live grep (search in files) |
+| `<leader>fG` | Live grep exact (case-sensitive, whole word) |
 | `<leader>fb` | File browser |
 | `<leader>fh` | Help tags |
 | `<leader>fr` | Recent files |
 | `<leader>fs` | Git status (modified, untracked) |
+| `Ctrl+q` | Send all results to quickfix list |
+| `:copen` | Reopen quickfix list |
+| `:cclose` | Close quickfix list |
 
 ## Session ([auto-session](https://github.com/rmagatti/auto-session))
 
