@@ -129,6 +129,16 @@ In visual mode, select lines first then use `:m` the same way.
 | `u` | Undo |
 | `Ctrl+r` | Redo |
 
+## Markdown preview ([markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim))
+
+Opens a live preview in the browser that auto-refreshes as you edit.
+
+| Key | Action |
+|-----|--------|
+| `:MarkdownPreview` | Open preview in browser |
+| `:MarkdownPreviewStop` | Close preview |
+| `:MarkdownPreviewToggle` | Toggle preview |
+
 ## Extending language support
 
 To extend language support you need to add language in the following files:
