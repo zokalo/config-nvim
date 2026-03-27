@@ -39,6 +39,8 @@ Shows modified, staged, untracked files with different colors.
 
 ## Telescope (fuzzy search)
 
+Telescope uses a terminal-based previewer. Install [bat](https://github.com/sharkdp/bat) for syntax highlighting in previews: `brew install bat`
+
 | Key | Action |
 |-----|--------|
 | `<leader>ff` | Find files |

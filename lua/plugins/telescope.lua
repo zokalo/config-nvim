@@ -8,8 +8,12 @@ return {
   },
   config = function()
     local telescope = require("telescope")
+    local previewers = require("telescope.previewers")
+
     telescope.setup({
       defaults = {
+        file_previewer = previewers.cat.new,
+        grep_previewer = previewers.vimgrep.new,
         layout_strategy = "horizontal",
         layout_config = {
           horizontal = {
