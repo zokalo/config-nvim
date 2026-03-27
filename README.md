@@ -76,6 +76,7 @@ Shows added, changed, and deleted lines in the sign column.
 | `<leader>hp` | Preview hunk |
 | `<leader>hd` | Diff against index |
 | `<leader>hr` | Reset hunk |
+| `<leader>hb` | Blame line (full commit info) |
 
 ## Buffers ([bufferline.nvim](https://github.com/akinsho/bufferline.nvim))
 
@@ -95,6 +96,38 @@ Shows added, changed, and deleted lines in the sign column.
 | `Ctrl+n` | Next item |
 | `Ctrl+p` | Previous item |
 | `Ctrl+e` | Abort |
+
+## Copying and pasting
+
+System clipboard is used by default (`clipboard=unnamedplus` in `options.lua`), so all yank/paste operations work with system copy/paste.
+
+| Key | Action |
+|-----|--------|
+| `yy` | Copy current line |
+| `2yy` | Copy 2 lines |
+| `yiw` | Copy word under cursor |
+| `y$` | Copy from cursor to end of line |
+| `p` | Paste below / after cursor |
+| `P` | Paste above / before cursor |
+
+## Moving lines
+
+| Key | Action |
+|-----|--------|
+| `:m 5` | Move current line to after line 5 |
+| `:m 0` | Move current line to top of file |
+| `:m $` | Move current line to end of file |
+| `:m +1` | Move current line down 1 line (same as `:m+`) |
+| `:m -2` | Move current line up 1 line |
+
+In visual mode, select lines first then use `:m` the same way.
+
+## Undo / Redo
+
+| Key | Action |
+|-----|--------|
+| `u` | Undo |
+| `Ctrl+r` | Redo |
 
 ## Extending language support
 

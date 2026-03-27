@@ -37,6 +37,9 @@ vim.opt.listchars = { tab = "→ ", trail = "-", space = "·" }
 -- vim.opt.termguicolors = true -- default value in nvim
 -- vim.opt.background = "dark" -- default value
 
+-- clipboard
+vim.opt.clipboard = "unnamedplus" -- use system clipboard for all yank/paste
+
 -- search settings
 vim.opt.ignorecase = true
 vim.opt.smartcase = true -- no ignore case when pattern has uppercase

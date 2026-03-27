@@ -19,6 +19,7 @@ return {
       map("n", "<leader>hp", gs.preview_hunk, "Preview hunk")
       map("n", "<leader>hd", gs.diffthis, "Diff against index")
       map("n", "<leader>hr", gs.reset_hunk, "Reset hunk")
+      map("n", "<leader>hb", function() gs.blame_line({ full = true }) end, "Blame line")
     end,
   },
 }
