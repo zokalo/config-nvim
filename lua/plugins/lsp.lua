@@ -20,6 +20,19 @@ return {
         "mypy",
       },
     })
+
+    -- flake8 doesn't read pyproject.toml natively; inject Flake8-pyproject
+    -- into Mason's isolated flake8 venv so [tool.flake8] is picked up.
+    vim.api.nvim_create_autocmd("User", {
+      pattern = "MasonToolsUpdateCompleted",
+      callback = function()
+        local pip = vim.fn.stdpath("data") .. "/mason/packages/flake8/venv/bin/pip"
+        if vim.fn.executable(pip) == 1 then
+          vim.fn.jobstart({ pip, "install", "--quiet", "Flake8-pyproject" })
+        end
+      end,
+    })
+
     -- Highlight diagnostics in code (underline + virtual text)
     vim.diagnostic.config({
       underline = true,
