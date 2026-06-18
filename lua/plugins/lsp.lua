@@ -57,7 +57,9 @@ return {
 
     require("mason-lspconfig").setup({
       ensure_installed = { "pyright" },
-      automatic_enable = true,
+      -- pylsp bundles pycodestyle, which double-reports lint with its own
+      -- hardcoded 79-char limit. flake8 (via nvim-lint) already covers this.
+      automatic_enable = { exclude = { "pylsp" } },
     })
   end,
 }
